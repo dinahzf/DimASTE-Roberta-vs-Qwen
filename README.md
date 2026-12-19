@@ -32,8 +32,8 @@ as an instruction-following extractor.
 - **Restaurant outperformed laptop for Qwen**, possibly because technical domains have more varied aspect vocabulary.
 
 ## Project Files
-- 📊 [Presentation slides (PDF)](slides/DimASTE-presentation.pdf)
-- 📄 [Full report (PDF)](report/DimASTE-BERT-LLM-paper.pdf)
-- 💻 Code (Python notebooks):
+- [Presentation slides (PDF)](slides/DimASTE-presentation.pdf)
+- [Full report (PDF)](report/DimASTE-BERT-LLM-paper.pdf)
+- Code (Python notebooks):
   - [RoBERTa pipeline](notebooks/DimASTE-RoBERTa.ipynb)
   - [Qwen LLM fine-tuning](notebooks/DimASTE-LLM-Qwen.ipynb)
