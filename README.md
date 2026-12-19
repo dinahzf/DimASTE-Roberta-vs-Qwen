@@ -31,6 +31,9 @@ as an instruction-following extractor.
 - **Simpler was better:** a more detailed prompt (Trial b) and more aggressive LoRA settings (Trial c) both lowered cF1 (e.g., laptop 0.598 → 0.588 → 0.558).
 - **Restaurant outperformed laptop for Qwen**, possibly because technical domains have more varied aspect vocabulary.
 
-## Presentation Slide
-![Slides overview](slides/overview.png)
-[Full slides (PDF)](slides/presentation.pdf) · [Full report (PDF)](report/report.pdf)
+## Project Files
+- 📊 [Presentation slides (PDF)](slides/DimASTE-presentation.pdf)
+- 📄 [Full report (PDF)](report/DimASTE-BERT-LLM-paper.pdf)
+- 💻 Code (Python notebooks):
+  - [RoBERTa pipeline](notebooks/DimASTE-RoBERTa.ipynb)
+  - [Qwen LLM fine-tuning](notebooks/DimASTE-LLM-Qwen.ipynb)
