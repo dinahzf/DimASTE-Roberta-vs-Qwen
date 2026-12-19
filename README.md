@@ -23,7 +23,6 @@ as an instruction-following extractor.
 - **Python, PyTorch, Hugging Face Transformers:** building the RoBERTa pipeline (BIO sequence labeling, pairing classifier, valence-arousal regression)
 - **QLoRA (4-bit quantization):** fine-tuning Qwen2.5-1.5B-Instruct on limited GPU memory, training only ~1.18% of parameters
 - **Unsloth:** faster, memory-efficient LLM training
-- **Instruction-based prompting (one-shot):** letting the LLM output all triplets in one step
 - **Kaggle Notebooks:** ran all experiments.
 
 ## Key Insights
