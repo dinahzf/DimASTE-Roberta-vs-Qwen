@@ -33,7 +33,7 @@ as an instruction-following extractor.
 
 ## Project Files
 - [Presentation slides (PDF)](slides/DimASTE-presentation.pdf)
-- [Full report (PDF)](report/DimASTE-BERT-LLM-paper.pdf)
+- [Full paper (PDF)](report/DimASTE-BERT-LLM-paper.pdf)
 - Code (Python notebooks):
   - [RoBERTa pipeline](notebooks/DimASTE-RoBERTa.ipynb)
   - [Qwen LLM fine-tuning](notebooks/DimASTE-LLM-Qwen.ipynb)
