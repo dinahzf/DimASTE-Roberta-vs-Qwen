@@ -34,6 +34,7 @@ as an instruction-following extractor.
 ## Project Files
 - Slides
 <img width="3880" height="3320" alt="DimASTE-BERT-LLM-slides" src="https://github.com/user-attachments/assets/42add020-df6c-4cb9-a443-33128ae97c2e" />
+
 - [Full paper (PDF)](report/DimASTE-BERT-LLM-paper.pdf)
 - Code (Python notebooks):
   - [RoBERTa pipeline](notebooks/DimASTE-RoBERTa.ipynb)
